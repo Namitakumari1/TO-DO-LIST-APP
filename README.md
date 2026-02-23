@@ -6,8 +6,7 @@ In this project, I practiced component structure, props, state management, condi
 
 ## GitHub Repository
 
-[To-Do List App](https://github.com/your-username/TO-DO-LIST-APP)
-
+[To-Do List App Repository](https://github.com/Namitakumari1/TO-DO-LIST-APP)
 
 ## Features
 
